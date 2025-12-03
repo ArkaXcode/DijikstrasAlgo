@@ -1,0 +1,22 @@
+===== DIJKSTRA GRID PATH FINDER (CUSTOM + BLOCKS) =====
+1. Find Path
+2. Exit
+Enter choice: 1
+Enter grid rows (n): 10
+Enter grid columns (m): 10
+Enter number of blocked cells: 7
+Enter blocked cell positions (x y):
+4 0
+4 1
+4 2
+4 3 
+4 4
+4 5
+4 6
+Enter start x: 0
+Enter start y: 0
+Enter end x: 9
+Enter end y: 9
+
+Shortest Path:
+(0,0) -> (1,0) -> (1,1) -> (1,2) -> (2,2) -> (2,3) -> (2,4) -> (2,5) -> (2,6) -> (3,6) -> (3,7) -> (4,7) -> (5,7) -> (6,7) -> (7,7) -> (8,7) -> (9,7) -> (9,8) -> (9,9)
